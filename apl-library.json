@@ -1,0 +1,20 @@
+{
+  "name": "fastsimdjson",
+  "package": "fastsimdjson",
+  "version": "1.0.0",
+  "title": "مكتبة fastsimdjson — مكتبة fastsimdjson للغة APL للغة APL",
+  "description": "مكتبة fastsimdjson للغة APL. كلمات عربية للغة APL تلف حزمة fastsimdjson.",
+  "entry": "fastsimdjson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastsimdjson"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastsimdjson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastsimdjson"
+}
