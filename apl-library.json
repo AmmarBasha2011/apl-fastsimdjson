@@ -3,7 +3,7 @@
  "package": "fastsimdjson",
  "version": "1.0.0",
  "title": "مكتبة fastsimdjson للغة APL",
- "description": "مكتبة fastsimdjson للغة APL. كلمات عربية للغة APL تلف حزمة fastsimdjson.",
+ "description": "تحليل JSON بسرعة فائقة بأسماء عربية: المصفوفات والتدفّقات ومعالجة الأخطاء.",
  "entry": "fastsimdjson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
