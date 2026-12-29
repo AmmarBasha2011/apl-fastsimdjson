@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fastsimdjson للغة APL
 
 مكتبة fastsimdjson للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastsimdjson`.
